@@ -1,3 +1,7 @@
+.webColor {
+    background-color: #D7E8ED;
+}
+
 /* This is the Index CSS Code*/
 
 li {
@@ -12,7 +16,7 @@ li a {
     color: rgb(0, 0, 0);
     padding: 20px;
     text-align: center;
-    background-color: rgb(147, 203, 223);
+    background-color: #3197AD;
     text-decoration: none;
 }
 ul {

@@ -1,0 +1,124 @@
+/* This is the Index CSS Code*/
+
+li {
+    list-style: none;
+    float: left;
+    border-right-color: #ffffff;
+    border-right-width: 1px;
+    border-right-style: solid;
+}
+li a {
+    display: block;
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    text-align: center;
+    background-color: rgb(147, 203, 223);
+    text-decoration: none;
+}
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 10px;
+}
+
+ul li a {
+    display: block;
+    padding: 10px 15px;
+    background-color: rgb(147, 203, 223);
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    border-radius: 5px;
+}
+ul li a:hover {
+    background-color: rgb(147, 203, 223);
+    text-decoration: none;
+}
+li a:hover {
+    background-color: rgb(110, 159, 177);
+}
+
+/* This is the end of the Index CSS Code*/
+
+/* Process CSS */
+.fil {
+    background-color: rgb(231, 245, 255);
+}
+
+.head {
+    padding-top: 20px;
+    padding-bottom: 5px;  
+    font-family: 'Palintino Linotype';
+    font-weight: 570;
+}
+
+.headfont {
+    font-family: 'Palintino Linotype';
+    font-weight: 570;
+}
+
+.mar {
+    position: relative;
+    align-items: center;
+    justify-content: center;
+   
+    left: 100px;
+    width: 1050px;
+    max-width: 100%;
+    height: 550px;
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+.text {
+    font-size: 20px;
+    font-family: 'Palintino Linotype';
+    line-height: 2.5;
+    word-spacing: 5px;
+}
+
+.bor {
+    border: thin, line, black;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.ri {
+    float: right;
+    border: 5px, double, black;
+}
+
+.down {
+  position: relative;
+  width: 50%;
+  max-width: 380px;
+  
+}
+
+.overlay {
+  position: absolute; 
+  bottom: 0; 
+  background: rgb(0, 0, 0);
+  background: rgba(0, 0, 0, 0.5); 
+  color: #f1f1f1; 
+  width: 94%;
+  transition: .5s ease;
+  opacity:0;
+  color: white;
+  font-size: 20px;
+  padding: 20px;
+  text-align: center;
+}
+
+.down:hover .overlay {
+  opacity: 1;
+}
+/* End of Process CSS */
+
+.buttonFont {
+    font-family: 'palintino linotype';
+    font-size: 20px;
+}

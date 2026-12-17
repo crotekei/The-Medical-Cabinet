@@ -32,11 +32,11 @@ ul li a {
     border-radius: 5px;
 }
 ul li a:hover {
-    background-color: rgb(147, 203, 223);
+    background-color: rgb(102, 158, 179);
     text-decoration: none;
 }
 li a:hover {
-    background-color: rgb(110, 159, 177);
+    background-color: rgb(88, 131, 146);
 }
 
 /* This is the end of the Index CSS Code*/
@@ -51,6 +51,9 @@ li a:hover {
     padding-bottom: 5px;  
     font-family: 'Palintino Linotype';
     font-weight: 570;
+}
+.headers {
+    font-weight: bold;
 }
 
 .headfont {
@@ -79,6 +82,7 @@ li a:hover {
 }
 
 .bor {
+    border: thin, line, black;
     padding-top: 30px;
     padding-bottom: 30px;
     padding-left: 50px;
